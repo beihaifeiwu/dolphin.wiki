@@ -46,7 +46,7 @@
     <jdbcConnection driverClass="com.mysql.jdbc.Driver"
                     connectionURL="jdbc:mysql://192.168.81.128/xmbg_test?useUnicode=true&amp;characterEncoding=utf-8"
                     userId="root"
-                    password="liupin"
+                    password="root"
         >
     </jdbcConnection>
 
