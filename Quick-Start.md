@@ -85,4 +85,5 @@
 
 </generatorConfiguration>
 ```
-## use command **mvn clean generate-test-sources** to generate mybatis mapper files
+## generate source and xml files
+ use command **mvn clean generate-test-sources** to generate mybatis mapper files
