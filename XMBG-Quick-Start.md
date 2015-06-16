@@ -1,26 +1,26 @@
 ## import xmbg plugin to the pom
 ```xml
-          <!-- XMBG test for mysql -->
-          <plugin>
-            <groupId>com.freetmp</groupId>
-            <artifactId>xmbg-maven-plugin</artifactId>
-            <version>${project.version}</version>
-            <executions>
-              <execution>
-                <goals>
-                  <goal>generate</goal>
-                </goals>
-                <phase>generate-test-sources</phase>
-              </execution>
-            </executions>
-            <configuration>
-              <configurationFile>${basedir}/src/test/resources/generatorConfig-mysql.xml</configurationFile>
-              <overwrite>true</overwrite>
-              <disableGeom>true</disableGeom>
-              <outputDirectory>${basedir}/target/generated-test-sources/xmbg</outputDirectory>
-              <verbose>true</verbose>
-            </configuration>
-          </plugin>
+<!-- XMBG test for mysql -->
+<plugin>
+ <groupId>com.freetmp</groupId>
+ <artifactId>xmbg-maven-plugin</artifactId>
+ <version>${project.version}</version>
+ <executions>
+  <execution>
+    <goals>
+      <goal>generate</goal>
+    </goals>
+    <phase>generate-test-sources</phase>
+  </execution>
+ </executions>
+ <configuration>
+  <configurationFile>${basedir}/src/test/resources/generatorConfig-mysql.xml</configurationFile>
+  <overwrite>true</overwrite>
+  <disableGeom>true</disableGeom>
+  <outputDirectory>${basedir}/target/generated-test-sources/xmbg</outputDirectory>
+  <verbose>true</verbose>
+ </configuration>
+</plugin>
 ```
 ## edit related generatorConfig xml file
 ```xml
